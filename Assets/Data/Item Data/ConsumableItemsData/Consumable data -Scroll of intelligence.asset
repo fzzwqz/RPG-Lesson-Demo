@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b161b482b98c9a2489ed27abef3f6be8, type: 3}
+  m_Name: Consumable data -Scroll of intelligence
+  m_EditorClassIdentifier: 
+  itemPrice: 100
+  minStackSizeAtShop: 1
+  maxStackSizeAtShop: 5
+  craftRecipe: []
+  itemName: intelligence
+  itemIcon: {fileID: 471156448, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
+  ItemType: 4
+  maxStackSize: 5
+  itemEffect: {fileID: 11400000, guid: 18d7f686e5ae0f843bbfa518fb75b5dd, type: 2}

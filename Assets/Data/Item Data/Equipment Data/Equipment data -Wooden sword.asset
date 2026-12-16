@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a3af0d5f55d9bd4ba33f5d47c44f9d0, type: 3}
+  m_Name: Equipment data -Wooden sword
+  m_EditorClassIdentifier: 
+  itemPrice: 100
+  minStackSizeAtShop: 1
+  maxStackSizeAtShop: 1
+  itemRarity: 146
+  dropChance: 65
+  maxDropChance: 65
+  craftRecipe:
+  - itemData: {fileID: 11400000, guid: c70e73ddf146c2a40876c4dfe335859c, type: 2}
+    stackSize: 3
+    itemEffect: {fileID: 0}
+  - itemData: {fileID: 11400000, guid: 6b9b2281f3b7362468d4cd1a74672af2, type: 2}
+    stackSize: 1
+    itemEffect: {fileID: 0}
+  itemName: Wooden sword
+  itemIcon: {fileID: -1874319225, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
+  ItemType: 1
+  maxStackSize: 1
+  itemEffect: {fileID: 0}
+  modifiers:
+  - statType: 7
+    value: 4
+  - statType: 3
+    value: 2

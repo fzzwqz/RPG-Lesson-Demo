@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a3af0d5f55d9bd4ba33f5d47c44f9d0, type: 3}
+  m_Name: Equipment data -Winter Touch
+  m_EditorClassIdentifier: 
+  itemName: Winter Touch
+  itemIcon: {fileID: 1691704480, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
+  ItemType: 2
+  maxStackSize: 1
+  itemEffect: {fileID: 11400000, guid: 36c9c602e4cac824ea1e6fb0f0b3d251, type: 2}
+  modifiers:
+  - statType: 0
+    value: 250
+  - statType: 14
+    value: 20
+  - statType: 16
+    value: 40
