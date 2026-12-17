@@ -12,6 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d4578910044108489db658e657b38b9, type: 3}
   m_Name: Item effect data  - Refund all skills
   m_EditorClassIdentifier: 
-  effectDescription: 'Reset all skills
-
-    and points'
+  effectDescription: "\u91CD\u7F6E\u6240\u6709\u6280\u80FD\n\u548C\u6280\u80FD\u70B9"

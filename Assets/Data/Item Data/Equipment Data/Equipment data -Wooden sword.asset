@@ -25,7 +25,7 @@ MonoBehaviour:
   - itemData: {fileID: 11400000, guid: 6b9b2281f3b7362468d4cd1a74672af2, type: 2}
     stackSize: 1
     itemEffect: {fileID: 0}
-  itemName: Wooden sword
+  itemName: "\u6728\u5251"
   itemIcon: {fileID: -1874319225, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   ItemType: 1
   maxStackSize: 1

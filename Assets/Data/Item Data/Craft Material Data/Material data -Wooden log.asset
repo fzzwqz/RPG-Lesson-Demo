@@ -15,8 +15,11 @@ MonoBehaviour:
   itemPrice: 100
   minStackSizeAtShop: 1
   maxStackSizeAtShop: 100
+  itemRarity: 100
+  dropChance: 65
+  maxDropChance: 65
   craftRecipe: []
-  itemName: WoodenLog
+  itemName: "\u539F\u6728"
   itemIcon: {fileID: 2121528099, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   ItemType: 0
   maxStackSize: 7

@@ -12,14 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b05f30c54261b84c806ef06deeb4a03, type: 3}
   m_Name: Skill data - Time lost shard
   m_EditorClassIdentifier: 
-  displayName: Time lost shard
-  description: 'Create a time shard before you dash.
-
-    (Inherits all upgrades
-    of Time shard Ability)'
+  displayName: "\u9057\u5931\u65F6\u5149\u788E\u7247"
+  description: "\u51B2\u523A\u524D\u521B\u5EFA\u4E00\u4E2A\u65F6\u95F4\u788E\u7247\u3002\n\uFF08\u7EE7\u627F\u201C\u65F6\u95F4\u788E\u7247\u201D\u6280\u80FD\u7684\u6240\u6709\u5347\u7EA7\uFF09"
   icon: {fileID: -1522456131, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   cost: 2
   skillType: 0
   upgradeData:
     upgradeType: 3
     cooldown: 3
+  unlockedByDefault: 0

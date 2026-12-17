@@ -25,7 +25,7 @@ MonoBehaviour:
   - itemData: {fileID: 11400000, guid: f0862bb4a7bc3e4458646ce4d19dbab2, type: 2}
     stackSize: 2
     itemEffect: {fileID: 0}
-  itemName: bloody sword
+  itemName: "\u67D3\u8840\u4E4B\u5251"
   itemIcon: {fileID: -1869451262, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   ItemType: 1
   maxStackSize: 1

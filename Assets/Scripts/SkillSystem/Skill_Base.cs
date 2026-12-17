@@ -24,7 +24,7 @@ public class Skill_Base : MonoBehaviour
         upgradeType = upgrade.upgradeType;
         cooldown = upgrade.cooldown;
 
-        player.ui.inGameUI.GetSkillSlot(skillType).SetupSkillSlot(skillData);   //相当于两个子树的叶子节点相连了
+        GetHudSlot()?.SetupSkillSlot(skillData);   //相当于两个子树的叶子节点相连了
         ResetCoolDown();
     }
     public bool CanUseSkill()
@@ -39,13 +39,22 @@ public class Skill_Base : MonoBehaviour
 
     public void SetSkillOnCooldown()
     {
-        player.ui.inGameUI.GetSkillSlot(skillType).StartCooldown(cooldown);
+        GetHudSlot()?.StartCooldown(cooldown);
         lastTimeUsed = Time.time;
     }
     public void ResetCooldownBy(float cooldownReduction) => lastTimeUsed -= cooldownReduction;
     public void ResetCoolDown()
     {
-        player.ui.inGameUI.GetSkillSlot(skillType).ResetCoolDown();
+        GetHudSlot()?.ResetCoolDown();
         lastTimeUsed = Time.time - cooldown;
     }
+    private UI_SkillSlot GetHudSlot()
+    {
+        if (player == null || player.ui == null || player.ui.inGameUI == null)
+            return null;
+        return player.ui.inGameUI.GetSkillSlot(skillType);
+    }
+    public SkillUpgradeType GetUpgrade() => upgradeType;
+    public SkillType GetSkillType()=> skillType;
+
 }

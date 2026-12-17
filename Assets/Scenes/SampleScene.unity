@@ -178,8 +178,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -389,8 +389,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -768,10 +768,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Wooden sword
+  m_text: "\u6728\u5251"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -906,8 +906,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -995,7 +995,7 @@ GameObject:
   - component: {fileID: 38598786}
   - component: {fileID: 38598787}
   m_Layer: 5
-  m_Name: UI_TreeNode-Time echo
+  m_Name: "UI_TreeNode-\u65F6\u95F4\u56DE\u54CD"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1041,7 +1041,7 @@ MonoBehaviour:
   isUnlocked: 0
   isLocked: 0
   skillData: {fileID: 11400000, guid: fec800c1c42401a4a871c27e211a08b3, type: 2}
-  skillName: Time echo
+  skillName: "\u65F6\u95F4\u56DE\u54CD"
   skillIcon: {fileID: 539115087}
   lockedColorHex: '#9F9797'
   skillPoint: 1
@@ -1237,8 +1237,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u6750\u6599\u5E93"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1523,8 +1523,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1659,8 +1659,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1816,8 +1816,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 5
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2641,8 +2641,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2731,7 +2731,7 @@ GameObject:
   - component: {fileID: 102711788}
   - component: {fileID: 102711787}
   m_Layer: 10
-  m_Name: Object_ItemPickupAnimalLeather
+  m_Name: "Object_ItemPickup\u52A8\u7269\u76AE\u9769"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2951,8 +2951,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u97F3\u6548              "
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3041,7 +3041,7 @@ GameObject:
   - component: {fileID: 108177143}
   - component: {fileID: 108177142}
   m_Layer: 10
-  m_Name: Object_ItemPickupSmall health potion
+  m_Name: "Object_ItemPickup\u5C0F\u578B\u751F\u547D\u836F\u6C34"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3546,8 +3546,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3833,8 +3833,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4078,10 +4078,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Button
+  m_text: "\u6309\u94AE"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4291,8 +4291,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4425,10 +4425,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Animal leather: 4/5'
+  m_text: "\u52A8\u7269\u76AE\u9769\uFF1A4/5"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4563,8 +4563,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4706,7 +4706,7 @@ GameObject:
   - component: {fileID: 141490728}
   - component: {fileID: 141490727}
   m_Layer: 5
-  m_Name: UI_Stat - Armor
+  m_Name: "UI_Stat - \u62A4\u7532"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4768,10 +4768,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Armor
+  m_text: "\u62A4\u7532"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5034,8 +5034,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5546,8 +5546,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u91D1\u94B1\uFF1A"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5822,8 +5822,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5958,8 +5958,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -6047,7 +6047,7 @@ GameObject:
   - component: {fileID: 199500701}
   - component: {fileID: 199500700}
   m_Layer: 5
-  m_Name: UI_TreeNode-Deja Vu
+  m_Name: "UI_TreeNode-\u65E2\u89C6\u611F"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6120,7 +6120,7 @@ MonoBehaviour:
   isUnlocked: 0
   isLocked: 0
   skillData: {fileID: 11400000, guid: 2b500dab70f18c9418539b9ac61c08db, type: 2}
-  skillName: Deja Vu
+  skillName: "\u65E2\u89C6\u611F"
   skillIcon: {fileID: 1083190761}
   lockedColorHex: '#9F9797'
   skillPoint: 3
@@ -7059,8 +7059,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -7245,10 +7245,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Wooden sword
+  m_text: "\u6728\u5251"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -7435,8 +7435,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -8255,6 +8255,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   maxInventorySize: 15
   itemList: []
+  itemDataBase: {fileID: 11400000, guid: 64c83037a493aff4587052d577a04899, type: 2}
   equipList:
   - slotType: 1
     equipedItem:
@@ -8277,7 +8278,6 @@ MonoBehaviour:
       stackSize: 0
       itemEffect: {fileID: 0}
   storage: {fileID: 0}
-  gold: 10000
   quickItems:
   - itemData: {fileID: 0}
     stackSize: 0
@@ -8285,6 +8285,7 @@ MonoBehaviour:
   - itemData: {fileID: 0}
     stackSize: 0
     itemEffect: {fileID: 0}
+  gold: 10000
 --- !u!114 &274070556
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8435,8 +8436,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -8601,7 +8602,7 @@ GameObject:
   - component: {fileID: 277780825}
   - component: {fileID: 277780824}
   m_Layer: 10
-  m_Name: Object_ItemPickupWoodenLog
+  m_Name: "Object_ItemPickup\u539F\u6728"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9203,8 +9204,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9337,10 +9338,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Wooden sword
+  m_text: "\u6728\u5251"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9647,7 +9648,7 @@ GameObject:
   - component: {fileID: 329389871}
   - component: {fileID: 329389870}
   m_Layer: 10
-  m_Name: Object_ItemPickupintelligence
+  m_Name: "Object_ItemPickup\u667A\u529B\u5377\u8F74"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9851,7 +9852,7 @@ GameObject:
   - component: {fileID: 342045615}
   - component: {fileID: 342045614}
   m_Layer: 5
-  m_Name: UI_Stat - Max Health
+  m_Name: "UI_Stat - \u6700\u5927\u751F\u547D"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9913,10 +9914,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Max Health
+  m_text: "\u6700\u5927\u751F\u547D"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -10493,8 +10494,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -10583,7 +10584,7 @@ GameObject:
   - component: {fileID: 365499099}
   - component: {fileID: 365499098}
   m_Layer: 10
-  m_Name: Object_ItemPickupWoodenLog
+  m_Name: "Object_ItemPickup\u539F\u6728"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10781,8 +10782,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -11045,8 +11046,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -11181,8 +11182,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u4FDD\u5B58\u5E76\u9000\u51FA"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: cf2f936e390a42a43910c1816e99ca87, type: 2}
-  m_sharedMaterial: {fileID: 7787366335064586361, guid: cf2f936e390a42a43910c1816e99ca87, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -11407,8 +11408,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -11543,8 +11544,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -11784,8 +11785,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -11918,10 +11919,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -12133,8 +12134,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -12292,8 +12293,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2034184573}
   m_HandleRect: {fileID: 2034184572}
   m_Direction: 2
-  m_Value: 1
-  m_Size: 0.96172893
+  m_Value: 0.99999714
+  m_Size: 0.9617289
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -12424,7 +12425,7 @@ GameObject:
   - component: {fileID: 424878599}
   - component: {fileID: 424878598}
   m_Layer: 10
-  m_Name: Object_ItemPickupWooden sword
+  m_Name: "Object_ItemPickup\u6728\u5251"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12576,7 +12577,7 @@ GameObject:
   - component: {fileID: 426250772}
   - component: {fileID: 426250771}
   m_Layer: 10
-  m_Name: Object_ItemPickupAnimalLeather
+  m_Name: "Object_ItemPickup\u52A8\u7269\u76AE\u9769"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -12849,8 +12850,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -13260,10 +13261,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Elemental Damage
+  m_text: "\u5143\u7D20\u4F24\u5BB3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -13657,10 +13658,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -13823,7 +13824,7 @@ GameObject:
   - component: {fileID: 456245228}
   - component: {fileID: 456245229}
   m_Layer: 5
-  m_Name: UI_TreeNode-Time lost shard
+  m_Name: "UI_TreeNode-\u9057\u5931\u65F6\u5149\u788E\u7247"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13849,7 +13850,7 @@ MonoBehaviour:
   isUnlocked: 0
   isLocked: 0
   skillData: {fileID: 11400000, guid: 950ed3644b09ac14a827354800f20562, type: 2}
-  skillName: Time lost shard
+  skillName: "\u9057\u5931\u65F6\u5149\u788E\u7247"
   skillIcon: {fileID: 760166757}
   lockedColorHex: '#9F9797'
   skillPoint: 2
@@ -14086,8 +14087,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -14222,8 +14223,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -14644,8 +14645,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -14982,8 +14983,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -15191,10 +15192,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -16005,8 +16006,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -16311,12 +16312,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Major Attributes
-
-'
+  m_text: "\u4E3B\u8981\u5C5E\u6027\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -16533,7 +16532,7 @@ GameObject:
   - component: {fileID: 556178318}
   - component: {fileID: 556178317}
   m_Layer: 5
-  m_Name: UI_Stat - Fire Damage
+  m_Name: "UI_Stat - \u706B\u7130\u4F24\u5BB3"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -16595,10 +16594,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Fire Damage
+  m_text: "\u706B\u7130\u4F24\u5BB3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -17043,8 +17042,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -17179,8 +17178,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -17845,8 +17844,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -17981,8 +17980,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -18222,7 +18221,7 @@ GameObject:
   - component: {fileID: 608398589}
   - component: {fileID: 608398588}
   m_Layer: 10
-  m_Name: Object_ItemPickupWoodenLog
+  m_Name: "Object_ItemPickup\u539F\u6728"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -18923,7 +18922,7 @@ GameObject:
   - component: {fileID: 635859895}
   - component: {fileID: 635859894}
   m_Layer: 10
-  m_Name: Object_ItemPickupWoodenLog
+  m_Name: "Object_ItemPickup\u539F\u6728"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19271,8 +19270,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -19377,10 +19376,10 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1158555477}
-  - {fileID: 199500699}
   - {fileID: 1228358950}
   - {fileID: 456245230}
   - {fileID: 1992948787}
+  - {fileID: 199500699}
   m_Father: {fileID: 1538955956}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -19447,8 +19446,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -19537,7 +19536,7 @@ GameObject:
   - component: {fileID: 654461952}
   - component: {fileID: 654461951}
   m_Layer: 10
-  m_Name: Object_ItemPickupWoodenLog
+  m_Name: "Object_ItemPickup\u539F\u6728"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19889,7 +19888,7 @@ RectTransform:
   m_Father: {fileID: 961999536}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 0.514, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -19990,8 +19989,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -20178,8 +20177,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -20517,8 +20516,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -20767,7 +20766,7 @@ GameObject:
   - component: {fileID: 698904259}
   - component: {fileID: 698904258}
   m_Layer: 5
-  m_Name: UI_Stat - Lightning Resistance
+  m_Name: "UI_Stat - \u95EA\u7535\u6297\u6027"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20829,10 +20828,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Lightning Resistance
+  m_text: "\u95EA\u7535\u6297\u6027"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -21297,8 +21296,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u80CC\u666F\u97F3\u4E50"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -21560,8 +21559,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -21923,10 +21922,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -22061,8 +22060,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -22314,8 +22313,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -22555,7 +22554,7 @@ GameObject:
   - component: {fileID: 754645873}
   - component: {fileID: 754645872}
   m_Layer: 5
-  m_Name: UI_Stat - Health Regeneration
+  m_Name: "UI_Stat - \u751F\u547D\u518D\u751F"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -22617,10 +22616,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Health Regeneration
+  m_text: "\u751F\u547D\u518D\u751F"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -22958,8 +22957,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -23304,8 +23303,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -23515,8 +23514,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: F
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: cf2f936e390a42a43910c1816e99ca87, type: 2}
-  m_sharedMaterial: {fileID: 7787366335064586361, guid: cf2f936e390a42a43910c1816e99ca87, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -23540,7 +23539,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 58.8
+  m_fontSize: 59.35
   m_fontSizeBase: 36.19
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -23610,7 +23609,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 7787366335064586361, guid: cf2f936e390a42a43910c1816e99ca87, type: 2}
+  - {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -23693,8 +23692,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -23829,8 +23828,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -24324,8 +24323,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -63440,8 +63439,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -63726,8 +63725,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -63803,6 +63802,52 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 839505493}
   m_CullTransparentMesh: 1
+--- !u!1 &841633442
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 841633444}
+  - component: {fileID: 841633443}
+  m_Layer: 0
+  m_Name: '***Save Manager***'
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &841633443
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841633442}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b814450cb74e814bb28188eaa4dd3f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  fileName: unityalexdev.json
+  encryptData: 0
+--- !u!4 &841633444
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 841633442}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 123.390976, y: 150.95882, z: 0.5821397}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &841665648
 GameObject:
   m_ObjectHideFlags: 0
@@ -63891,7 +63936,7 @@ GameObject:
   - component: {fileID: 842696454}
   - component: {fileID: 842696453}
   m_Layer: 10
-  m_Name: Object_ItemPickupBook of Oblivion
+  m_Name: "Object_ItemPickup\u9057\u5FD8\u4E4B\u4E66"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -84908,8 +84953,8 @@ RectTransform:
   - {fileID: 1404682048}
   m_Father: {fileID: 446988642}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMin: {x: 0.514, y: 0}
+  m_AnchorMax: {x: 0.514, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -85200,8 +85245,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -85336,8 +85381,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -85426,7 +85471,7 @@ GameObject:
   - component: {fileID: 866847329}
   - component: {fileID: 866847328}
   m_Layer: 5
-  m_Name: UI_Stat - Lightning Damage
+  m_Name: "UI_Stat - \u95EA\u7535\u4F24\u5BB3"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -85488,10 +85533,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Lightning Damage
+  m_text: "\u95EA\u7535\u4F24\u5BB3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -85701,8 +85746,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -85857,12 +85902,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Physical Damage
-
-'
+  m_text: "\u7269\u7406\u4F24\u5BB3\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -86070,10 +86113,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Price:35x3-105g.
+  m_text: "\u4EF7\u683C\uFF1A35\xD73-105\u91D1"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -86283,8 +86326,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: F
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: cf2f936e390a42a43910c1816e99ca87, type: 2}
-  m_sharedMaterial: {fileID: 7787366335064586361, guid: cf2f936e390a42a43910c1816e99ca87, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -86308,7 +86351,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 58.8
+  m_fontSize: 59.35
   m_fontSizeBase: 36.19
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -86378,7 +86421,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 7787366335064586361, guid: cf2f936e390a42a43910c1816e99ca87, type: 2}
+  - {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -86459,8 +86502,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -86595,8 +86638,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -86956,7 +86999,7 @@ GameObject:
   - component: {fileID: 915025163}
   - component: {fileID: 915025162}
   m_Layer: 5
-  m_Name: UI_Stat - Intelligence
+  m_Name: "UI_Stat - \u667A\u529B"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -87018,10 +87061,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Intelligence
+  m_text: "\u667A\u529B"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -87786,10 +87829,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -88253,10 +88296,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -88534,12 +88577,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Default Skill descriptionDefault Skill descriptionDefault Skill descriptionDefault
-    Skill descriptionDefault Skill descriptionDefault Skill descriptionDefault Skill
-    descriptionDefault Skill descriptionDefault Skill description
+  m_text: "\u9ED8\u8BA4\u6280\u80FD\u63CF\u8FF0"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -88879,10 +88920,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -89620,8 +89661,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -89906,8 +89947,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -90273,7 +90314,7 @@ GameObject:
   - component: {fileID: 1035180196}
   - component: {fileID: 1035180195}
   m_Layer: 5
-  m_Name: UI_Stat - Agility
+  m_Name: "UI_Stat - \u654F\u6377"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -90335,10 +90376,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Agility
+  m_text: "\u654F\u6377"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -90523,8 +90564,8 @@ RectTransform:
   - {fileID: 1821994283}
   m_Father: {fileID: 168910848}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMin: {x: 0.514, y: 0}
+  m_AnchorMax: {x: 0.514, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -90679,6 +90720,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   maxInventorySize: 15
   itemList: []
+  itemDataBase: {fileID: 11400000, guid: 64c83037a493aff4587052d577a04899, type: 2}
   shopData: {fileID: 11400000, guid: 896c82c47f35db942a910fd1331d8bf7, type: 2}
   minItemsAmount: 4
 --- !u!1 &1045739769
@@ -90815,8 +90857,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -91176,8 +91218,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -91445,8 +91487,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 42/108
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -91871,8 +91913,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -92007,8 +92049,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -92143,8 +92185,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -93092,10 +93134,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -93184,7 +93226,7 @@ GameObject:
   - component: {fileID: 1117441905}
   - component: {fileID: 1117441904}
   m_Layer: 10
-  m_Name: Object_ItemPickupbloody sword
+  m_Name: "Object_ItemPickup\u67D3\u8840\u4E4B\u5251"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -93552,10 +93594,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Elemental Resistance
+  m_text: "\u5143\u7D20\u6297\u6027"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -93945,7 +93987,7 @@ GameObject:
   - component: {fileID: 1143780727}
   - component: {fileID: 1143780726}
   m_Layer: 5
-  m_Name: UI_Stat - Critical Power
+  m_Name: "UI_Stat - \u66B4\u51FB\u4F24\u5BB3"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -94007,10 +94049,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Critical Power
+  m_text: "\u66B4\u51FB\u4F24\u5BB3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -94429,7 +94471,7 @@ GameObject:
   - component: {fileID: 1158555479}
   - component: {fileID: 1158555478}
   m_Layer: 5
-  m_Name: UI_TreeNode-Quick dash
+  m_Name: "UI_TreeNode-\u75BE\u901F\u51B2\u523A"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -94499,7 +94541,7 @@ MonoBehaviour:
   isUnlocked: 0
   isLocked: 0
   skillData: {fileID: 11400000, guid: 1fe8a7e82edc4a74981c5f1659b80c0d, type: 2}
-  skillName: Quick dash
+  skillName: "\u75BE\u901F\u51B2\u523A"
   skillIcon: {fileID: 235809228}
   lockedColorHex: '#9F9797'
   skillPoint: 0
@@ -95001,8 +95043,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -95137,8 +95179,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -95271,10 +95313,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -95394,7 +95436,7 @@ GameObject:
   - component: {fileID: 1179431191}
   - component: {fileID: 1179431190}
   m_Layer: 5
-  m_Name: UI_Stat - Damage
+  m_Name: "UI_Stat - \u4F24\u5BB3"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -95456,10 +95498,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Damage
+  m_text: "\u4F24\u5BB3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -95594,8 +95636,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -95811,7 +95853,7 @@ GameObject:
   - component: {fileID: 1194770332}
   - component: {fileID: 1194770333}
   m_Layer: 5
-  m_Name: UI_TreeNode-Healing wisp
+  m_Name: "UI_TreeNode-\u6CBB\u6108\u5149\u7075"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -95836,7 +95878,7 @@ MonoBehaviour:
   isUnlocked: 0
   isLocked: 0
   skillData: {fileID: 11400000, guid: 5810fe73db502e146b2f69c13e264a80, type: 2}
-  skillName: Healing wisp
+  skillName: "\u6CBB\u6108\u5149\u7075"
   skillIcon: {fileID: 1884464087}
   lockedColorHex: '#9F9797'
   skillPoint: 2
@@ -96074,12 +96116,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Defense
-
-'
+  m_text: "\u9632\u5FA1\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -96212,10 +96252,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -96348,10 +96388,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Locked
+  m_text: "\u672A\u89E3\u9501"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -96590,7 +96630,7 @@ GameObject:
   - component: {fileID: 1206320761}
   - component: {fileID: 1206320760}
   m_Layer: 10
-  m_Name: Object_ItemPickupSmall health potion
+  m_Name: "Object_ItemPickup\u5C0F\u578B\u751F\u547D\u836F\u6C34"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -96921,7 +96961,7 @@ GameObject:
   - component: {fileID: 1221752684}
   - component: {fileID: 1221752683}
   m_Layer: 5
-  m_Name: UI_Stat - Ice Resistance
+  m_Name: "UI_Stat - \u51B0\u971C\u6297\u6027"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -96983,10 +97023,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Ice Resistance
+  m_text: "\u51B0\u971C\u6297\u6027"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -97074,7 +97114,7 @@ GameObject:
   - component: {fileID: 1228358948}
   - component: {fileID: 1228358949}
   m_Layer: 5
-  m_Name: UI_TreeNode-Found fragment
+  m_Name: "UI_TreeNode-\u5BFB\u83B7\u788E\u7247"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -97098,7 +97138,7 @@ MonoBehaviour:
   isUnlocked: 0
   isLocked: 0
   skillData: {fileID: 11400000, guid: e8b7cc3a9147348439c51b659ad069b0, type: 2}
-  skillName: Found fragment
+  skillName: "\u5BFB\u83B7\u788E\u7247"
   skillIcon: {fileID: 1999840470}
   lockedColorHex: '#9F9797'
   skillPoint: 3
@@ -97335,8 +97375,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: X
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -97575,7 +97615,7 @@ GameObject:
   - component: {fileID: 1253583076}
   - component: {fileID: 1253583075}
   m_Layer: 5
-  m_Name: UI_Stat - Vitality
+  m_Name: "UI_Stat - \u4F53\u529B"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -97637,10 +97677,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Vitality
+  m_text: "\u4F53\u529B"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -97729,7 +97769,7 @@ GameObject:
   - component: {fileID: 1254811651}
   - component: {fileID: 1254811650}
   m_Layer: 5
-  m_Name: UI_Stat - Ice Damage
+  m_Name: "UI_Stat - \u51B0\u971C\u4F24\u5BB3"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -97791,10 +97831,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Ice Damage
+  m_text: "\u51B0\u971C\u4F24\u5BB3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -97927,12 +97967,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Default Skill requirements
-
-'
+  m_text: "\u9ED8\u8BA4\u6280\u80FD\u9700\u6C42\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -98568,10 +98606,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: sword
+  m_text: "\u5251"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -98706,8 +98744,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -98842,8 +98880,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -99106,8 +99144,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -99242,8 +99280,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -99483,8 +99521,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -99617,12 +99655,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'LMB:Equip/Use
-
-    L-Ctrl+LMB:Delete Item'
+  m_text: "\u5DE6\u952E\uFF1A\u88C5\u5907/\u4F7F\u7528\n\u5DE6Ctrl+\u5DE6\u952E\uFF1A\u5220\u9664\u7269\u54C1"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -99947,8 +99983,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -100451,8 +100487,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -100587,8 +100623,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -100926,8 +100962,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -101197,7 +101233,7 @@ GameObject:
   - component: {fileID: 1336727326}
   - component: {fileID: 1336727325}
   m_Layer: 10
-  m_Name: Object_ItemPickupWinter Touch
+  m_Name: "Object_ItemPickup\u5BD2\u51AC\u4E4B\u89E6"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -101545,8 +101581,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -101756,8 +101792,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -102001,8 +102037,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 114514
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -102176,8 +102212,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -102459,6 +102495,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   maxInventorySize: 15
   itemList: []
+  itemDataBase: {fileID: 11400000, guid: 64c83037a493aff4587052d577a04899, type: 2}
   materialStash: []
 --- !u!1 &1376277165
 GameObject:
@@ -102517,10 +102554,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -102678,8 +102715,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u91D1\u94B1\uFF1A"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -103175,8 +103212,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -104023,8 +104060,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -104113,7 +104150,7 @@ GameObject:
   - component: {fileID: 1430966537}
   - component: {fileID: 1430966536}
   m_Layer: 10
-  m_Name: Object_ItemPickupBaguate
+  m_Name: "Object_ItemPickup\u6CD5\u68CD\u9762\u5305"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -104489,10 +104526,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -104830,8 +104867,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -105039,10 +105076,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -105300,8 +105337,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -105583,8 +105620,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -105869,8 +105906,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -106027,8 +106064,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u8840\u6761\u663E\u793A"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -106613,8 +106650,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -106747,10 +106784,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Button
+  m_text: "\u6309\u94AE"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -107003,10 +107040,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Animal leather: 4/5'
+  m_text: "\u52A8\u7269\u76AE\u9769\uFF1A4/5"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -108109,7 +108146,7 @@ GameObject:
   - component: {fileID: 1586119953}
   - component: {fileID: 1586119952}
   m_Layer: 5
-  m_Name: UI_Stat - Fire Resistance
+  m_Name: "UI_Stat - \u706B\u7130\u6297\u6027"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -108171,10 +108208,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Fire Resistance
+  m_text: "\u706B\u7130\u6297\u6027"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -108358,7 +108395,7 @@ RectTransform:
   m_Father: {fileID: 2034955392}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 0.514, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 10, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -108459,8 +108496,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -108957,7 +108994,7 @@ GameObject:
   - component: {fileID: 1617015121}
   - component: {fileID: 1617015120}
   m_Layer: 5
-  m_Name: UI_Stat - Evasion
+  m_Name: "UI_Stat - \u95EA\u907F"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -109019,10 +109056,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Evasion
+  m_text: "\u95EA\u907F"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -109157,8 +109194,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -109392,8 +109429,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -109482,7 +109519,7 @@ GameObject:
   - component: {fileID: 1627416083}
   - component: {fileID: 1627416082}
   m_Layer: 10
-  m_Name: Object_ItemPickupWoodenLog
+  m_Name: "Object_ItemPickup\u539F\u6728"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -109753,10 +109790,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -109845,7 +109882,7 @@ GameObject:
   - component: {fileID: 1634713856}
   - component: {fileID: 1634713855}
   m_Layer: 10
-  m_Name: Object_ItemPickupSmall health potion
+  m_Name: "Object_ItemPickup\u5C0F\u578B\u751F\u547D\u836F\u6C34"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -110123,7 +110160,7 @@ GameObject:
   - component: {fileID: 1649102513}
   - component: {fileID: 1649102514}
   m_Layer: 5
-  m_Name: UI_TreeNode-Timeless attack
+  m_Name: "UI_TreeNode-\u65E0\u65F6\u4E4B\u51FB"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -110148,7 +110185,7 @@ MonoBehaviour:
   isUnlocked: 0
   isLocked: 0
   skillData: {fileID: 11400000, guid: feb39a4a0f0ae654e96fa3bd878983e3, type: 2}
-  skillName: Timeless attack
+  skillName: "\u65E0\u65F6\u4E4B\u51FB"
   skillIcon: {fileID: 1571991938}
   lockedColorHex: '#9F9797'
   skillPoint: 2
@@ -110240,8 +110277,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 114514
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -110413,10 +110450,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -110609,8 +110646,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -110849,10 +110886,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Wooden sword
+  m_text: "\u6728\u5251"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -111062,8 +111099,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -111198,8 +111235,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -111334,8 +111371,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -111592,7 +111629,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1676595188
 RectTransform:
   m_ObjectHideFlags: 0
@@ -111815,8 +111852,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -111949,10 +111986,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Default Skill Name
+  m_text: "\u9ED8\u8BA4\u6280\u80FD\u540D\u79F0"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -112085,10 +112122,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -112401,7 +112438,7 @@ GameObject:
   - component: {fileID: 1697316138}
   - component: {fileID: 1697316137}
   m_Layer: 5
-  m_Name: UI_TreeNode-Quick thinking
+  m_Name: "UI_TreeNode-\u601D\u7EF4\u654F\u6377"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -112473,7 +112510,7 @@ MonoBehaviour:
   isUnlocked: 0
   isLocked: 0
   skillData: {fileID: 11400000, guid: 3cf9e7fc5ffd3804b9d36b8834a4aa6b, type: 2}
-  skillName: Quick thinking
+  skillName: "\u601D\u7EF4\u654F\u6377"
   skillIcon: {fileID: 1336929854}
   lockedColorHex: '#9F9797'
   skillPoint: 3
@@ -112635,8 +112672,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u6280\u80FD\u70B9\uFF1A"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -112847,8 +112884,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -113260,8 +113297,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -113599,8 +113636,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -113735,8 +113772,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -114021,8 +114058,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -114614,10 +114651,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -114811,7 +114848,7 @@ GameObject:
   - component: {fileID: 1779074580}
   - component: {fileID: 1779074579}
   m_Layer: 10
-  m_Name: Object_ItemPickupAmulet of doom
+  m_Name: "Object_ItemPickup\u5384\u8FD0\u62A4\u7B26"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -115061,8 +115098,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -115197,8 +115234,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -115415,7 +115452,7 @@ GameObject:
   - component: {fileID: 1799735421}
   - component: {fileID: 1799735420}
   m_Layer: 10
-  m_Name: Object_ItemPickupBaguate
+  m_Name: "Object_ItemPickup\u6CD5\u68CD\u9762\u5305"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -115688,8 +115725,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -116264,8 +116301,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -116475,8 +116512,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -116686,8 +116723,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -117023,10 +117060,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Animal leather: 4/5'
+  m_text: "\u52A8\u7269\u76AE\u9769\uFF1A4/5"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -117161,8 +117198,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -117554,8 +117591,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -117922,7 +117959,7 @@ GameObject:
   - component: {fileID: 1887298876}
   - component: {fileID: 1887298875}
   m_Layer: 10
-  m_Name: Object_ItemPickupBaguate
+  m_Name: "Object_ItemPickup\u6CD5\u68CD\u9762\u5305"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -118120,8 +118157,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -118254,10 +118291,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -118871,7 +118908,7 @@ GameObject:
   - component: {fileID: 1935182541}
   - component: {fileID: 1935182540}
   m_Layer: 5
-  m_Name: UI_Stat - Elemental Damage
+  m_Name: "UI_Stat - \u5143\u7D20\u4F24\u5BB3"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -118933,10 +118970,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Elemental Damage
+  m_text: "\u5143\u7D20\u4F24\u5BB3"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -119240,10 +119277,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Animal leather: 4/5'
+  m_text: "\u52A8\u7269\u76AE\u9769\uFF1A4/5"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -119376,10 +119413,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Locked
+  m_text: "\u672A\u89E3\u9501"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -119560,7 +119597,7 @@ GameObject:
   - component: {fileID: 1962714947}
   - component: {fileID: 1962714946}
   m_Layer: 5
-  m_Name: UI_Stat - Armor Reduction
+  m_Name: "UI_Stat - \u62A4\u7532\u7A7F\u900F"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -119622,10 +119659,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Armor Reduction
+  m_text: "\u62A4\u7532\u7A7F\u900F"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -119767,7 +119804,7 @@ GameObject:
   - component: {fileID: 1965686837}
   - component: {fileID: 1965686836}
   m_Layer: 5
-  m_Name: UI_Stat - Attack Speed
+  m_Name: "UI_Stat - \u653B\u51FB\u901F\u5EA6"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -119829,10 +119866,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Attack Speed
+  m_text: "\u653B\u51FB\u901F\u5EA6"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -120092,10 +120129,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Sword of Hero
+  m_text: "\u82F1\u96C4\u4E4B\u5251"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -120263,8 +120300,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -120427,7 +120464,7 @@ GameObject:
   - component: {fileID: 1979747945}
   - component: {fileID: 1979747944}
   m_Layer: 5
-  m_Name: UI_TreeNode-Cleanse
+  m_Name: "UI_TreeNode-\u51C0\u5316"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -120499,7 +120536,7 @@ MonoBehaviour:
   isUnlocked: 0
   isLocked: 0
   skillData: {fileID: 11400000, guid: 9759f9e960a63e641a48ce2325e2a093, type: 2}
-  skillName: Cleanse
+  skillName: "\u51C0\u5316"
   skillIcon: {fileID: 286878531}
   lockedColorHex: '#9F9797'
   skillPoint: 3
@@ -120562,8 +120599,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -120651,7 +120688,7 @@ GameObject:
   - component: {fileID: 1992948786}
   - component: {fileID: 1992948785}
   m_Layer: 5
-  m_Name: UI_TreeNode-Echo step
+  m_Name: "UI_TreeNode-\u56DE\u54CD\u6B65"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -120701,7 +120738,7 @@ MonoBehaviour:
   isUnlocked: 0
   isLocked: 0
   skillData: {fileID: 11400000, guid: 0394db7c816e3504dac58e0ee39bde48, type: 2}
-  skillName: Echo step
+  skillName: "\u56DE\u54CD\u6B65"
   skillIcon: {fileID: 919921730}
   lockedColorHex: '#9F9797'
   skillPoint: 2
@@ -121188,8 +121225,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -121427,14 +121464,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'LMB:Equip/Use
-
-    RMB:Buy/Sell
-
-    L-Ctrl+RMB:Select All'
+  m_text: "\u5DE6\u952E\uFF1A\u88C5\u5907/\u4F7F\u7528\n\u53F3\u952E\uFF1A\u8D2D\u4E70/\u51FA\u552E\n\u5DE6Ctrl+\u53F3\u952E\uFF1A\u5168\u90E8\u9009\u62E9"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -121598,10 +121631,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -121788,7 +121821,7 @@ GameObject:
   - component: {fileID: 2032841218}
   - component: {fileID: 2032841220}
   m_Layer: 5
-  m_Name: UI_Stat - Strength
+  m_Name: "UI_Stat - \u529B\u91CF"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -121835,10 +121868,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Strength
+  m_text: "\u529B\u91CF"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -121961,7 +121994,7 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 133102318}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0.03827107}
+  m_AnchorMin: {x: 0, y: 0.03827102}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 20, y: 20}
@@ -122400,8 +122433,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -122536,8 +122569,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -122776,8 +122809,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -122964,8 +122997,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -123054,7 +123087,7 @@ GameObject:
   - component: {fileID: 2071519133}
   - component: {fileID: 2071519132}
   m_Layer: 10
-  m_Name: Object_ItemPickupBaguate
+  m_Name: "Object_ItemPickup\u6CD5\u68CD\u9762\u5305"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -123281,7 +123314,7 @@ GameObject:
   - component: {fileID: 2076193615}
   - component: {fileID: 2076193614}
   m_Layer: 10
-  m_Name: Object_ItemPickupAnimalLeather
+  m_Name: "Object_ItemPickup\u52A8\u7269\u76AE\u9769"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -123486,7 +123519,7 @@ GameObject:
   - component: {fileID: 2088201575}
   - component: {fileID: 2088201574}
   m_Layer: 5
-  m_Name: UI_Stat - Critical Chance
+  m_Name: "UI_Stat - \u66B4\u51FB\u7387"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -123548,10 +123581,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Critical Chance
+  m_text: "\u66B4\u51FB\u7387"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -124017,8 +124050,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -124151,10 +124184,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: "\u65B0\u6587\u672C"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -124485,8 +124518,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -124621,8 +124654,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
-  m_sharedMaterial: {fileID: -7425419498889456799, guid: 90ade9510f3c4d245a2a463856889842, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -124711,7 +124744,7 @@ GameObject:
   - component: {fileID: 2139926594}
   - component: {fileID: 2139926593}
   m_Layer: 10
-  m_Name: Object_ItemPickupRing of luck
+  m_Name: "Object_ItemPickup\u5E78\u8FD0\u6212\u6307"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -125610,10 +125643,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Wooden sword
+  m_text: "\u6728\u5251"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -125701,10 +125734,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: CRAFT
+  m_text: "\u5408\u6210"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -125909,14 +125942,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '1. Pick a category
-
-    2. Pick an item to craft
-
-    3. Craft an item'
+  m_text: "1. \u9009\u62E9\u5206\u7C7B\n2. \u9009\u62E9\u8981\u5408\u6210\u7684\u7269\u54C1\n3.
+    \u5F00\u59CB\u5408\u6210"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -126358,10 +126388,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Animal leather: 4/5'
+  m_text: "\u52A8\u7269\u76AE\u9769\uFF1A4/5"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -126565,12 +126595,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'CRAFT
-
-'
+  m_text: "\u5408\u6210\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -127278,12 +127306,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'CRAFT
-
-'
+  m_text: "\u5408\u6210\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -127373,8 +127399,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -127480,10 +127506,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Craft book
+  m_text: "\u5408\u6210\u4E66"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -128714,12 +128740,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Inventory
-
-'
+  m_text: "\u80CC\u5305\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -128942,8 +128966,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -129195,8 +129219,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -129351,8 +129375,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -129881,8 +129905,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -130490,8 +130514,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 99
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -130757,10 +130781,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: STORAGE
+  m_text: "\u4ED3\u5E93"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -131481,10 +131505,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Storage
+  m_text: "\u4ED3\u5E93"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -132015,10 +132039,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: STORAGE
+  m_text: "\u4ED3\u5E93"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -132320,12 +132344,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Category
-
-'
+  m_text: "\u5206\u7C7B\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
+  m_sharedMaterial: {fileID: 2081366739030978450, guid: a8ed44fe8cf9cff42b01e7070770020e, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -132513,3 +132535,4 @@ SceneRoots:
   - {fileID: 1363667491}
   - {fileID: 414638584}
   - {fileID: 1159744805}
+  - {fileID: 841633444}

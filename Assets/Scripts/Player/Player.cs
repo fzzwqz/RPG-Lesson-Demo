@@ -4,6 +4,8 @@ using UnityEngine;
 
 public class Player : Entity
 {
+    public static Player Instance;
+
     public static event Action OnPlayerDeath;
     public UI ui {  get; private set; }
     public PlayerInputSet input { get; private set; }
@@ -51,6 +53,7 @@ public class Player : Entity
     protected override void Awake()
     {
         base.Awake();
+        Instance = this;
         vfx = GetComponent<Player_VFX>();
         input = new PlayerInputSet();
         ui=FindAnyObjectByType<UI>();
@@ -154,7 +157,7 @@ public class Player : Entity
         yield return new WaitForEndOfFrame();
         stateMachine.ChangeState(basicAttackState);
     }
-
+    public void TeleportPlayer(Vector3 positon)=>transform.position = positon;
     private void OnEnable()
     {
         input.Enable();

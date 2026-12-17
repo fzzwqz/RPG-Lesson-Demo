@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e2a1b19f0dd1ef49950465a0522f4bd, type: 3}
   m_Name: Item effect data  - Heal on doing phys damage
   m_EditorClassIdentifier: 
-  effectDescription: ceshizifu
+  effectDescription: "\u6D4B\u8BD5\u5B57\u7B26"
   percentHealedOnAttack: 0.2

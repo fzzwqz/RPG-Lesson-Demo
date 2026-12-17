@@ -34,6 +34,6 @@ public class UI_Merchant : MonoBehaviour
         merchantSlots.UpdateSlots(merchant.itemList);
         inventorySlots.UpdateSlots(inventory.itemList);
         equipSlots.UpdataEquipmentSlots(inventory.equipList);
-        goldText.text=inventory.gold.ToString("N0")+"g.";
+        goldText.text=inventory.gold.ToString("N0")+"金";
     }
 }

@@ -31,6 +31,7 @@ public class UI_SkillSlot : MonoBehaviour
     public void SetupSkillSlot(Skill_DataSO selectedSkill)
     {
         skillData = selectedSkill;
+        if (skillIcon == null) skillIcon = GetComponent<Image>();
         Color color= Color.black; color.a = .6f;
         cooldownImage.color = color;
         inputKeyText.text = inputKeyName;

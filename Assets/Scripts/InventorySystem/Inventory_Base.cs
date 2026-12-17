@@ -3,12 +3,15 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Inventory_Base : MonoBehaviour
+public class Inventory_Base : MonoBehaviour, ISaveable
 {
     protected Player player;
     public event Action OnInventoryChange;
     public int maxInventorySize = 15;
     public List<Inventory_Item> itemList = new List<Inventory_Item>();
+
+    [Header("ITEM DATA BASE")]
+    [SerializeField] protected ItemListDataSO itemDataBase;
     protected virtual void Awake()
     {
         player = GetComponent<Player>();
@@ -67,4 +70,14 @@ public class Inventory_Base : MonoBehaviour
         return itemList.Find(item => item.itemData == itemToFind.itemData); //找地址可能不同，但数据相同的物品
     }
     public void TriggerUpdateUI()=>OnInventoryChange?.Invoke();
+
+    public virtual void LoadData(GameData data)
+    {
+
+    }
+
+    public virtual void SaveData(ref GameData data)
+    {
+
+    }
 }

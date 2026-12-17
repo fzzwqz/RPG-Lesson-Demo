@@ -20,15 +20,27 @@ public class UI_ItemToolTip : UI_ToolTip
         int price=buyPrice?itemToShow.buyPrice:Mathf.FloorToInt(itemToShow.sellPrice);
         int totalPrice = price * itemToShow.stackSize;
 
-        string fullStackPrice = ($"Price:{price}x{itemToShow.stackSize}-{totalPrice}g.");
-        string singleStackPrice = ($"Price:{price}g.");
+        string fullStackPrice = ($"价格：{price}×{itemToShow.stackSize}-{totalPrice}金");
+        string singleStackPrice = ($"价格：{price}金");
 
         itemPrice.text = itemToShow.stackSize > 1 ? fullStackPrice : singleStackPrice;
-        itemType.text = itemToShow.itemData.ItemType.ToString();
+        itemType.text = GetItemTypeName(itemToShow.itemData.ItemType);
         itemInfo.text = itemToShow.GetItemInfo();
 
         string color = GetColorByRarity(itemToShow.itemData.itemRarity);
         itemName.text = GetColoredText(color, itemToShow.itemData.itemName);
+    }
+    private string GetItemTypeName(ItemType type)
+    {
+        switch (type)
+        {
+            case ItemType.Material: return "材料";
+            case ItemType.Weapon: return "武器";
+            case ItemType.Armor: return "护甲";
+            case ItemType.Trinket: return "饰品";
+            case ItemType.Consumable: return "消耗品";
+            default: return type.ToString();
+        }
     }
     private string GetColorByRarity(int rarity)
     {

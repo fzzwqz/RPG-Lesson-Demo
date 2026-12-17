@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8cd4282dbfc3ce743aed8e06e9c58126, type: 3}
   m_Name: Item effect data  - Buff Intelligence
   m_EditorClassIdentifier: 
-  effectDescription: "intelligence +20\nVitality\t+30"
+  effectDescription: "\u667A\u529B +20\n\u4F53\u529B\t+30"
   buffsToApply:
   - Type: 4
     Value: 20

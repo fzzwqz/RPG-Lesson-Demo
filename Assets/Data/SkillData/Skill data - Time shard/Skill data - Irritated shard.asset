@@ -12,7 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b05f30c54261b84c806ef06deeb4a03, type: 3}
   m_Name: Skill data - Irritated shard
   m_EditorClassIdentifier: 
-  displayName: Irritated shard
-  description: Shard will fly towards closest enemy
+  displayName: "\u8E81\u52A8\u788E\u7247"
+  description: "\u788E\u7247\u4F1A\u98DE\u5411\u6700\u8FD1\u7684\u654C\u4EBA"
   icon: {fileID: -1002496320, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   cost: 2
+  skillType: 0
+  upgradeData:
+    upgradeType: 0
+    cooldown: 0
+  unlockedByDefault: 0

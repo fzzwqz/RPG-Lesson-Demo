@@ -12,10 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2a3af0d5f55d9bd4ba33f5d47c44f9d0, type: 3}
   m_Name: Equipment data -Amulet of doom
   m_EditorClassIdentifier: 
-  itemName: Amulet of doom
+  itemPrice: 100
+  minStackSizeAtShop: 1
+  maxStackSizeAtShop: 1
+  itemRarity: 100
+  dropChance: 65
+  maxDropChance: 65
+  craftRecipe: []
+  itemName: "\u5384\u8FD0\u62A4\u7B26"
   itemIcon: {fileID: 1795426061, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   ItemType: 3
   maxStackSize: 1
+  itemEffect: {fileID: 0}
   modifiers:
   - statType: 2
     value: 10

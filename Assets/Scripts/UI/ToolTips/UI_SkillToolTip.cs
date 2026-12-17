@@ -17,7 +17,7 @@ public class UI_SkillToolTip : UI_ToolTip
     [SerializeField] private string notMetConditionHex;
     [SerializeField] private string importantInfoHex;
     [SerializeField] private Color exampleColor;
-    [SerializeField] private string lockedSkillText = "ÄãÒÑ¾­Ñ¡ÁËÁíÒ»ÌõÂ·Ïß£¬ÕâÌõÂ·ÏßÏÖÔÚ²»¿ÉÓÃ";
+    [SerializeField] private string lockedSkillText = "ä½ å·²ç»é€‰äº†å¦ä¸€æ¡è·¯çº¿ï¼Œè¿™æ¡è·¯çº¿ç°åœ¨ä¸å¯ç”¨";
     private Coroutine textEffectCo;
     protected override void Awake()
     {
@@ -64,10 +64,10 @@ public class UI_SkillToolTip : UI_ToolTip
     {
         StringBuilder sb = new StringBuilder();
 
-        sb.AppendLine("Requirements:");
+        sb.AppendLine("éœ€æ±‚ï¼š");
 
         string costColor = skillTree.EnoughSkillPoint(skillCost) ? metConditionHex : notMetConditionHex;
-        string costText = $"- {skillCost} skill point(s)";
+        string costText = $"- {skillCost} æŠ€èƒ½ç‚¹";
         string finalCostText = GetColoredText(costColor, costText);
 
         sb.AppendLine(finalCostText);
@@ -85,7 +85,7 @@ public class UI_SkillToolTip : UI_ToolTip
             return sb.ToString();
 
         sb.AppendLine(); // spacing
-        sb.AppendLine(GetColoredText(importantInfoHex, "Locks out:"));
+        sb.AppendLine(GetColoredText(importantInfoHex, "å°†é”å®šï¼š"));
 
         foreach (var node in conflictNodes)
         {

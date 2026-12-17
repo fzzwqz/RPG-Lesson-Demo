@@ -12,10 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b05f30c54261b84c806ef06deeb4a03, type: 3}
   m_Name: Skill data - Time echo
   m_EditorClassIdentifier: 
-  displayName: Time echo
-  description: 'Create a time echo of yourself.
-
-    The echo will distracts enemies.'
+  displayName: "\u65F6\u95F4\u56DE\u54CD"
+  description: "\u521B\u5EFA\u4E00\u4E2A\u81EA\u5DF1\u7684\u65F6\u95F4\u56DE\u54CD\u3002\n\u56DE\u54CD\u4F1A\u5438\u5F15\u654C\u4EBA\u7684\u6CE8\u610F\u529B\u3002"
   icon: {fileID: -1722438440, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   cost: 1
   skillType: 0

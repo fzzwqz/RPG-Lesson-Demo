@@ -12,7 +12,7 @@ public class Inventory_Item
 
     public int buyPrice {  get; private set; }  
     public float sellPrice {  get; private set; }
-    //ΪʲôҪ��Modifier:ÿ����ʰȡ�������������Ҳ�������ռ�Ʒ���������Լӳɵ���Ʒ
+    //为什么要有Modifier:每个可拾取物可能是武器，也可能是收集品，对有属性加成的物品
     public Inventory_Item(ItemDataSO itemData)
     {
             this.itemData = itemData;
@@ -43,7 +43,7 @@ public class Inventory_Item
     private EquipmentDataSO EquipmentData()
     {
         if (itemData is EquipmentDataSO equipment)         
-            //���itemData�ǲ���EuipmentDataSO���͵ı������ǵĻ��͸�������ı���
+            //检查itemData是不是EuipmentDataSO类型的变量，是的话就赋给后面的变量
             return equipment;
         return null;
     }
@@ -56,7 +56,7 @@ public class Inventory_Item
         if(itemData.ItemType==ItemType.Material)
         {
             sb.AppendLine("");
-            sb.AppendLine("Used for crafting");
+            sb.AppendLine("用于合成");
             sb.AppendLine("");
             sb.AppendLine("");
             return sb.ToString();
@@ -80,7 +80,7 @@ public class Inventory_Item
         if (itemEffect != null)
         {
             sb.AppendLine("");
-            sb.AppendLine("Unique effect:");
+            sb.AppendLine("独特效果：");
             sb.AppendLine(itemEffect.effectDescription);
         }
         sb.AppendLine("");
@@ -91,26 +91,26 @@ public class Inventory_Item
     {
         switch (type)
         {
-            case StatType.MaxHealth: return "Max Health";
-            case StatType.HealthRegen: return "Health Regeneration";
-            case StatType.Strength: return "Strength";
-            case StatType.Agility: return "Agility";
-            case StatType.Intelligence: return "Intelligence";
-            case StatType.Vitality: return "Vitality";
-            case StatType.AttackSpeed: return "Attack Speed";
-            case StatType.Damage: return "Damage";
-            case StatType.CritChance: return "Critical Chance";
-            case StatType.CritPower: return "Critical Power";
-            case StatType.ArmorReduction: return "Armor Reduction";
-            case StatType.FireDamage: return "Fire Damage";
-            case StatType.IceDamage: return "Ice Damage";
-            case StatType.LightningDamage: return "Lightning Damage";
-            case StatType.Armor: return "Armor";
-            case StatType.Evasion: return "Evasion";
-            case StatType.IceResistance: return "Ice Resistance";
-            case StatType.FireResistance: return "Fire Resistance";
-            case StatType.LightningResistance: return "Lightning Resistance";
-            default: return "Unknown Stat";
+            case StatType.MaxHealth: return "最大生命";
+            case StatType.HealthRegen: return "生命再生";
+            case StatType.Strength: return "力量";
+            case StatType.Agility: return "敏捷";
+            case StatType.Intelligence: return "智力";
+            case StatType.Vitality: return "体力";
+            case StatType.AttackSpeed: return "攻击速度";
+            case StatType.Damage: return "伤害";
+            case StatType.CritChance: return "暴击率";
+            case StatType.CritPower: return "暴击伤害";
+            case StatType.ArmorReduction: return "护甲穿透";
+            case StatType.FireDamage: return "火焰伤害";
+            case StatType.IceDamage: return "冰霜伤害";
+            case StatType.LightningDamage: return "闪电伤害";
+            case StatType.Armor: return "护甲";
+            case StatType.Evasion: return "闪避";
+            case StatType.IceResistance: return "冰霜抗性";
+            case StatType.FireResistance: return "火焰抗性";
+            case StatType.LightningResistance: return "闪电抗性";
+            default: return "未知属性";
         }
     }
     private bool IsPercentageStat(StatType type)

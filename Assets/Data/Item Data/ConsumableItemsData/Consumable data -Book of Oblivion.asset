@@ -19,7 +19,7 @@ MonoBehaviour:
   dropChance: 44.1
   maxDropChance: 65
   craftRecipe: []
-  itemName: Book of Oblivion
+  itemName: "\u9057\u5FD8\u4E4B\u4E66"
   itemIcon: {fileID: 44634440, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   ItemType: 4
   maxStackSize: 1

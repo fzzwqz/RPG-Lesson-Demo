@@ -12,7 +12,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b05f30c54261b84c806ef06deeb4a03, type: 3}
   m_Name: Skill data - Timeless attack
   m_EditorClassIdentifier: 
-  displayName: Timeless attack
-  description: The Time echo can perform 1 attack.
+  displayName: "\u65E0\u65F6\u4E4B\u51FB"
+  description: "\u65F6\u95F4\u56DE\u54CD\u53EF\u4EE5\u53D1\u8D77 1 \u6B21\u653B\u51FB\u3002"
   icon: {fileID: 2086999864, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   cost: 2
+  skillType: 0
+  upgradeData:
+    upgradeType: 0
+    cooldown: 0
+  unlockedByDefault: 0

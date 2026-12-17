@@ -15,8 +15,11 @@ MonoBehaviour:
   itemPrice: 100
   minStackSizeAtShop: 1
   maxStackSizeAtShop: 5
+  itemRarity: 100
+  dropChance: 65
+  maxDropChance: 65
   craftRecipe: []
-  itemName: intelligence
+  itemName: "\u667A\u529B\u5377\u8F74"
   itemIcon: {fileID: 471156448, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   ItemType: 4
   maxStackSize: 5

@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 1759130245251515930}
   - component: {fileID: 6956135714539637337}
   m_Layer: 10
-  m_Name: Object_ItemPickupBaguate
+  m_Name: "Object_ItemPickup\u6CD5\u68CD\u9762\u5305"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

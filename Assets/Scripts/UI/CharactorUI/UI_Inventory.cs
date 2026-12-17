@@ -11,16 +11,21 @@ public class UI_Inventory : MonoBehaviour
     [SerializeField] private TextMeshProUGUI goldText;
     private void Awake()
     {
-        inventory = FindFirstObjectByType<Inventory_Player>();            //playerÉÏµÄInventory
+        inventory = FindFirstObjectByType<Inventory_Player>();            //playerä¸Šçš„Inventory
 
-        inventory.OnInventoryChange += UpdateUI;    //°ó¶¨ÊÂ¼þ
+        inventory.OnInventoryChange += UpdateUI;    //ç»‘å®šäº‹ä»¶
         UpdateUI();                                                            
+    }
+    private void OnEnable()
+    {
+        if (inventory == null) return;
+        UpdateUI();
     }
     private void UpdateUI()
     {
         inventorySlotsParent.UpdateSlots(inventory.itemList);
         uiEquipSlotParent.UpdataEquipmentSlots(inventory.equipList);
-        goldText.text = inventory.gold.ToString("N0") + "g.";
+        goldText.text = inventory.gold.ToString("N0") + "é‡‘";
     }
 
 }

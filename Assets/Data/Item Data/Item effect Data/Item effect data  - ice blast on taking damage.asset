@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9466a9ce4f2c87541be0b4de8804077e, type: 3}
   m_Name: Item effect data  - ice blast on taking damage
   m_EditorClassIdentifier: 
-  effectDescription: 15%below  ice blast 150 ice damage  40s cooldown
+  effectDescription: "\u751F\u547D\u4F4E\u4E8E 15% \u65F6\u91CA\u653E\u51B0\u971C\u51B2\u51FB\uFF0C\u9020\u6210
+    150 \u70B9\u51B0\u971C\u4F24\u5BB3\uFF0C\u51B7\u5374 40 \u79D2"
   iceDamage: 150
   whatIsEnemy:
     serializedVersion: 2

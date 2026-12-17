@@ -12,10 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b05f30c54261b84c806ef06deeb4a03, type: 3}
   m_Name: Skill data - Quick dash
   m_EditorClassIdentifier: 
-  displayName: Quick dash
-  description: 'Dash to avoid attacks.
-
-    You cannot take damage while dashing.'
+  displayName: "\u75BE\u901F\u51B2\u523A"
+  description: "\u51B2\u523A\u4EE5\u8EB2\u907F\u653B\u51FB\u3002\n\u51B2\u523A\u671F\u95F4\u4E0D\u4F1A\u53D7\u5230\u4F24\u5BB3\u3002"
   icon: {fileID: -947599915, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   cost: 0
   skillType: 0

@@ -15,8 +15,11 @@ MonoBehaviour:
   itemPrice: 100
   minStackSizeAtShop: 1
   maxStackSizeAtShop: 100
+  itemRarity: 100
+  dropChance: 65
+  maxDropChance: 65
   craftRecipe: []
-  itemName: Baguate
+  itemName: "\u6CD5\u68CD\u9762\u5305"
   itemIcon: {fileID: 1302156159, guid: 4cb22113f17b1634cbe9d4d53f51310e, type: 3}
   ItemType: 0
   maxStackSize: 10

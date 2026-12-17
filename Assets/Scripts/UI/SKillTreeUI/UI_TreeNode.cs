@@ -54,12 +54,24 @@ public class UI_TreeNode : MonoBehaviour, IPointerEnterHandler, IPointerExitHand
     private void Unlock()
     {
         if (isUnlocked) return;
+
         isUnlocked = true;
+        UpdateIconColor(Color.white);
+        LockConflictNodes();
+
         skillTree.RemoveSkillPoints(skillData.cost);
+        connectHandler.UnlockConnectionImage(true);
+        var playerSkill = skillTree.skillManager == null ? null : skillTree.skillManager.GetSkillByType(skillData.skillType);
+        if (playerSkill != null)
+            playerSkill.SetSkillUpgrade(skillData);
+    }
+    public void UnlockWithSaveData()
+    {
+        GetNeededComponents();
+        isUnlocked = true;
         UpdateIconColor(Color.white);
         LockConflictNodes();
         connectHandler.UnlockConnectionImage(true);
-        skillTree.skillManager.GetSkillByType(skillData.skillType).SetSkillUpgrade(skillData);
     }
     private bool CanBeUnlocked()
     {
