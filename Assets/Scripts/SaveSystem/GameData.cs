@@ -17,7 +17,10 @@ public class GameData
     public SerializableDictionary<string, bool> skillTreeUI;
     public SerializableDictionary<SkillType, SkillUpgradeType> skillUpgrades;
 
-    public Vector3 savedCheckpoint;
+    public SerializableDictionary<string, bool> unlockedCheckpoints;
+
+    public string lastScenePlayed;
+    public Vector3 lastPlayerPos;
     public GameData()
     {
         inventory=new SerializableDictionary<string, int>();
@@ -28,5 +31,7 @@ public class GameData
 
         skillTreeUI = new SerializableDictionary<string, bool>();
         skillUpgrades = new SerializableDictionary<SkillType, SkillUpgradeType>();
+
+        unlockedCheckpoints=new SerializableDictionary<string, bool>();
     }
 }

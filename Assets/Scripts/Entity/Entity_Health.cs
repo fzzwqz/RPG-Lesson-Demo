@@ -17,17 +17,17 @@ public class Entity_Health : MonoBehaviour,IDamagable
     [SerializeField]protected bool isDead;
     [SerializeField]protected float currentHealth;
     [Header("Health regen")]
-    [SerializeField] private float regenInterval = 1;           //再生间隔，每隔多长时间治疗实体一次
+    [SerializeField] private float regenInterval = 1;           //????,????????????
     [SerializeField] private bool canRegenerateHealth = true;
 
     [Header("On Damage Knockback")]
-    [SerializeField] private Vector2 knockbackPower=new Vector2(1.4f,2.5f);//放在health里而不放在combat中，避免所有怪物都只受一个玩家的击退力影响
+    [SerializeField] private Vector2 knockbackPower=new Vector2(1.4f,2.5f);//??health?????combat?,???????????????????
     [SerializeField] private Vector2 heavyKnockbackpower = new Vector2(7, 7);
     [SerializeField] private float knockbackDuration=.2f; 
     [SerializeField] private float heavyKnockbackDuration = .5f;
     [Header("On Heavy Damage")]
     [SerializeField] private float heavyDamageThreshold = .3f;
-    private void Awake()
+    protected virtual void Awake()
     {
         entityVfx = GetComponent<Entity_VFX>();
         entity = GetComponent<Entity>();
@@ -109,7 +109,7 @@ public class Entity_Health : MonoBehaviour,IDamagable
         if (currentHealth < 0)
             Die();
     }
-    private void Die()
+    protected virtual void Die()
     {
         isDead = true;
         entity.EntityDeath();

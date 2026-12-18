@@ -2,37 +2,48 @@ using UnityEngine;
 
 public class Object_CheckPoint : MonoBehaviour,ISaveable
 {
-    private Object_CheckPoint[] allCheckpoints;
+    [SerializeField] private string checkpointId;
+    [SerializeField] private Transform respawnPoint;
+    public bool isActive {  get; private set; }
     private Animator anim;
+
 
     private void Awake()
     {
-
         anim = GetComponentInChildren<Animator>();
-        allCheckpoints = FindObjectsByType<Object_CheckPoint>(FindObjectsSortMode.None);
+    }
+    public string GetCheckpointId() => checkpointId;
+    public Vector3 GetPosition()=>respawnPoint==null?transform.position:respawnPoint.position;
+    private void OnValidate()
+    {
+#if UNITY_EDITOR
+        if(string.IsNullOrEmpty(checkpointId))
+        {
+            checkpointId=System.Guid.NewGuid().ToString();
+        }
+#endif
     }
     public void ActivateCheckpoint(bool activate)
     {
+        isActive = activate;
         anim.SetBool("isActive", activate);
     }
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        foreach (var point in allCheckpoints)
-            point.ActivateCheckpoint(false);
-        SaveManager.instance.GetGameData().savedCheckpoint =transform.position;
         ActivateCheckpoint(true);
     }
 
     public void LoadData(GameData data)
     {
-        bool active=data.savedCheckpoint== transform.position;
+        bool active = data.unlockedCheckpoints.TryGetValue(checkpointId, out active);
         ActivateCheckpoint(active);
-        if(active)
-        Player.Instance.TeleportPlayer(transform.position);
     }
 
     public void SaveData(ref GameData data)
     {
+        if (isActive == false) return;
 
+        if (data.unlockedCheckpoints.ContainsKey(checkpointId) == false)
+            data.unlockedCheckpoints.Add(checkpointId, true);
     }
 }

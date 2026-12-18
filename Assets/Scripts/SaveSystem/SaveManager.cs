@@ -21,7 +21,7 @@ public class SaveManager : MonoBehaviour
         dataHandler = new FileDataHandler(Application.persistentDataPath, fileName,encryptData);
         allSaveables = FindISaveables();
 
-        yield return new WaitForSeconds(.01f);
+        yield return null;
         LoadGame();
     }
     private void LoadGame()
@@ -59,5 +59,7 @@ public class SaveManager : MonoBehaviour
     {
         dataHandler=new FileDataHandler(Application.persistentDataPath, fileName,encryptData);
         dataHandler.DeleteData();
+
+        LoadGame();
     }
 }
