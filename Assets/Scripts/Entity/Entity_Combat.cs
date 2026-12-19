@@ -3,12 +3,13 @@ using UnityEngine;
 
 public class Entity_Combat : MonoBehaviour
 {
+    private Entity_SFX sfx;
     public event Action<float> onDoingPhysicalDamage;
     private Entity_VFX vfx;
     private Entity_Stats stats;
     [Header("Target detection")]
     [SerializeField] private Transform targetCheck;
-    [SerializeField] private float targetCheckRadius=1;
+    [SerializeField] private float targetCheckRadius = 1;
     [SerializeField] private LayerMask whatIsTarget;
 
     [Header("Status effect details")]
@@ -22,29 +23,34 @@ public class Entity_Combat : MonoBehaviour
     {
         vfx = GetComponent<Entity_VFX>();
         stats = GetComponent<Entity_Stats>();
+        sfx = GetComponent<Entity_SFX>();
     }
     public void PerformAttack() //被调用的方法
     {
-      //每帧都在获取范围内的对象
-        foreach (var target in GetDetectedColliders()) 
+        bool targetGotHit = false;
+        //每帧都在获取范围内的对象
+        foreach (var target in GetDetectedColliders())
         {
             IDamagable damgable = target.GetComponent<IDamagable>();
             if (damgable == null)
                 continue;
-            float elementalDamage = stats.GetElementalDamage(out DamageType damageType,.6f);
-            float damage = stats.GetPhysicalDamage(out bool isCrit,1.5f);
-            bool targetGotHit= damgable.TakeDamage(damage, transform,elementalDamage, damageType);    //调用对应对象的TakeDamage方法,转到了Health类
+            float elementalDamage = stats.GetElementalDamage(out DamageType damageType, .6f);
+            float damage = stats.GetPhysicalDamage(out bool isCrit, 1.5f);
+            targetGotHit = damgable.TakeDamage(damage, transform, elementalDamage, damageType);    //调用对应对象的TakeDamage方法,转到了Health类
             if (damageType != DamageType.None) ApplyStatusEffect(target.transform, damageType);
 
-            if(targetGotHit)
+            if (targetGotHit)
             {
                 onDoingPhysicalDamage?.Invoke(damage);
                 vfx.UpdateOnHitColor(damageType);
                 vfx.CreateOnHitVFX(target.transform, isCrit);
+                sfx.PlayAttackHit();
             }
         }
+        if (targetGotHit == false)
+            sfx?.PlayAttackMiss();
     }
-    public void ApplyStatusEffect(Transform target, DamageType damageType,float scaleFactor=1)
+    public void ApplyStatusEffect(Transform target, DamageType damageType, float scaleFactor = 1)
     {
         Entity_StatusHandler statusHandler = target.GetComponent<Entity_StatusHandler>();
         if (statusHandler == null) return;
@@ -54,13 +60,13 @@ public class Entity_Combat : MonoBehaviour
         if (damageType == DamageType.Fire && statusHandler.CanBeApplied(DamageType.Fire))
         {
             scaleFactor = fireScale;
-            float fireDamage = stats.offense.fireDamage.GetValue()*scaleFactor;
+            float fireDamage = stats.offense.fireDamage.GetValue() * scaleFactor;
             statusHandler.ApplyBurnEffect(defaultDuration, fireDamage);
         }
-        if(damageType==DamageType.Lightning&&statusHandler.CanBeApplied(DamageType.Lightning))
+        if (damageType == DamageType.Lightning && statusHandler.CanBeApplied(DamageType.Lightning))
         {
             scaleFactor = lightningScale;
-            float lightningDamage = stats.offense.lightningDamage.GetValue()*scaleFactor;
+            float lightningDamage = stats.offense.lightningDamage.GetValue() * scaleFactor;
             statusHandler.ApplyElectrifyEffect(defaultDuration, lightningDamage, electrifyChargeBuildUp);
         }
 

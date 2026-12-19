@@ -62118,6 +62118,22 @@ PrefabInstance:
       propertyPath: m_SizeDelta.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4129617598413336734, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4129617598413336734, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4129617598413336734, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4129617598413336734, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4201394981003024618, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -62229,6 +62245,22 @@ PrefabInstance:
     - target: {fileID: 5304138534028944863, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -130.45137
+      objectReference: {fileID: 0}
+    - target: {fileID: 5894500118356617160, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5894500118356617160, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5894500118356617160, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5894500118356617160, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6070152236713498158, guid: 498f2133e27a64842b3c8a45c3454156, type: 3}
       propertyPath: m_AnchorMax.y
